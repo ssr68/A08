@@ -1,0 +1,157 @@
+/* custom property */
+:root {
+	--accent-color: #800000;  /* could also be coded #800 */
+	--gradient-color: #f6bb73;
+}
+
+/* reset */
+* {
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+}
+
+/* default styles */
+body {
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: calc(90% + 0.2vw);
+	width: 80%;
+	max-width: 1024px;
+	margin: auto;
+	border: 2px solid var(--accent-color);
+	line-height: 1.5;
+}
+
+a:hover,
+a:focus {
+	font-style: italic;
+	color: var(--accent-color);
+}
+
+h1, h2, h3, p, ul {
+	padding: .5em 0;
+	line-height: 1.2;
+}
+
+h1 {
+	font-size: 150%;
+}
+
+h2 {
+	font-size: 130%;
+	color: var(--accent-color);
+}
+
+h3 {
+	font-size: 105%;
+}
+
+ul {
+	margin-left: 2em;
+}
+
+/* the styles for the header */
+header {
+	border-bottom: 2px solid var(--accent-color);
+	background-image: linear-gradient(
+	    30deg, var(--gradient-color) 0%, white 30%, white 65%, var(--gradient-color) 100%);
+}
+
+header h2 {
+	font-size: 175%;
+	padding: .5em 0 0 0;
+	line-height: 1.2;
+}
+
+header h3 {
+	font-size: 130%;
+	font-style: italic;
+	padding-bottom: 1em;
+	line-height: 1.2;
+}
+
+header img {
+	float: left;
+	margin: .75em 1em;
+}
+
+/* the styles for the main content */
+main {
+	padding: 0 1em 1em;
+	display: flex;
+}
+
+main blockquote {
+	font-style: italic;
+	padding-left: 1em;
+}
+
+main img {
+	border: 4px double var(--accent-color);
+	border-radius: 10px;
+}
+
+/* the styles for the footer */
+footer {
+	background-color: var(--accent-color);
+}
+
+footer p {
+	text-align: center;
+	color: white;
+	padding: 1em 0;
+}
+
+aside {
+	flex-basis: 25%;
+}
+
+aside img {
+	min-width: 40px;
+	max-width: 75px;
+}
+
+section {
+	flex-basis: 75%;
+}
+
+/* speaker section styles */
+.speaker {
+	/* nothing required here yet, but the selectors below apply inside it */
+}
+
+/* nested overrides based on instructions */
+
+.speaker h1 {
+	color: var(--accent-color);
+}
+
+.speaker h2 {
+	color: black;
+}
+
+.speaker p {
+	padding-top: .5em;
+	padding-bottom: .5em;
+}
+
+
+article {
+    border-top: 2px solid var(--accent-color);
+    border-bottom: 2px solid var(--accent-color);
+    padding: 1em 0; /* keeps space around content */
+}
+
+section img, article img {
+    float: right;
+    margin-left: 1em;
+    margin-bottom: 1em;
+    border: 4px double var(--accent-color);
+    border-radius: 10px;
+    max-width: 250px;
+}
+
+/* CSS class */
+.large {
+	font-size: 125%;
+}
